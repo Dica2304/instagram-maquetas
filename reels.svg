@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1" data-name="Capa 1">
+    <rect width="42" height="42" rx="11" ry="11"/>
+  </g>
+  <g id="Capa_2" data-name="Capa 2">
+    <polygon class="cls-1" points="12.74 2 23.43 2 29.26 12 18.57 12 12.74 2"/>
+    <path class="cls-1" d="M25.74,2h5.26c4.98,0,9,4.02,9,9v1h-8.43l-5.83-10Z"/>
+    <path class="cls-1" d="M10.49,2.1l5.77,9.9H2v-1C2,6.2,5.76,2.38,10.49,2.1Z"/>
+  </g>
+  <g id="Capa_3" data-name="Capa 3">
+    <path class="cls-1" d="M2,14h38v17c0,4.98-4.02,9-9,9H11c-4.98,0-9-4.02-9-9V14Z"/>
+  </g>
+  <g id="Capa_4" data-name="Capa 4">
+    <path d="M17.98,19.01c-1.54.04-2.98,1.26-2.98,2.94v9.08c0,2.25,2.55,3.67,4.51,2.56l7.99-4.54c1.94-1.11,1.94-4.01,0-5.12l-7.99-4.54h0c-.49-.28-1.01-.4-1.53-.38Z"/>
+    <path d="M17.98,20.99c.18,0,.36.05.54.15l7.99,4.54c.71.4.71,1.24,0,1.64l-7.99,4.54c-.72.41-1.52-.05-1.52-.82v-9.08c0-.38.2-.69.49-.85.15-.08.31-.12.49-.12Z"/>
+  </g>
+</svg>

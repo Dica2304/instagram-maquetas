@@ -16,8 +16,8 @@
         grid-template-columns: repeat(12, 1fr);
         grid-template-rows: repeat(8, 1fr);
         gap: 8px;
-        
-        
+        width: 100vw;
+        height: 100vh;
     }
         
     .a {
@@ -25,12 +25,13 @@
         grid-row: span 8 / span 8;
         /*background-color: cornflowerblue;*/
         height: 100 vh;
+      
     }
 
     .b {
         grid-column: span 7 / span 7;
         grid-column-start: 3;
-        background-color: lightcoral;
+        /*background-color: lightcoral;*/
         height: 100px;
         
     }
@@ -40,7 +41,7 @@
         grid-row: span 7 / span 7;
         grid-column-start: 3;
         grid-row-start: 2;
-        background-color: lightseagreen;
+        /*background-color: lightseagreen;*/
         height: 800 px;
     }
 
@@ -49,7 +50,7 @@
         grid-row: span 8 / span 8;
         grid-column-start: 10;
         grid-row-start: 1;
-        background-color: lightgoldenrodyellow;
+        /*background-color: lightgoldenrodyellow;*/
         height: 100 vh;
     }
      
@@ -241,7 +242,7 @@
             text-overflow:unset;
             white-space: nowrap;
             display: flex;
-            align-items: center;
+            
         }
 
         .scroll-btn {
@@ -272,6 +273,14 @@
         .stories-wrapper {
             position: relative;
         }
+
+        .mover{
+            margin-top: 200px;
+        }
+
+        .mover-arriba{
+            margin-top: -25px;
+        }
     </style>
 </head>
 <body>
@@ -295,21 +304,38 @@
             &nbsp;Explorar</a>
         <br>
         <a class="btn btn-light d-flex" href="#" role="button">
-            <img src="images/house.svg" alt="" width="20px" >
-            &nbsp; <strong>Inicio</strong></a>
+            <img src="images/reels.svg" alt="" width="20px" >
+            &nbsp;Reels</a>
         <br>
         <a class="btn btn-light d-flex" href="#" role="button">
-            <img src="images/house.svg" alt="" width="20px" >
-            &nbsp; <strong>Inicio</strong></a>
+            <img src="images/mensajess.svg" alt="" width="20px" >
+            &nbsp;Mensajes</a>
         <br>
         <a class="btn btn-light d-flex" href="#" role="button">
-            <img src="images/house.svg" alt="" width="20px" >
-            &nbsp; <strong>Inicio</strong></a>
+            <img src="images/crear.svg" alt="" width="20px" >
+            &nbsp;Crear</a>
+        <br>
+        <a class="btn btn-light d-flex" href="#" role="button">
+            <img src="images/yopidos.svg" alt="" width="20px" >
+            &nbsp;Perfil</a>
+        <br>
+        <div class="mover">
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="images/threads.svg" alt="" width="20px" >
+                &nbsp;Threads</a>
+        </div>
+        <br>
+        <a class="btn btn-light d-flex" href="#" role="button">
+            <img src="images/menu.svg" alt="" width="20px" >
+            &nbsp;Más</a>
+        <br>
+
+    
     </nav>
     <header class="b">
     
         <!--Meto botones de carrusel-->
-        <div class="stories-container d-flex justify-content-center">
+        <div class="stories-container mover-arriba">
         <div class="stories-header"> 
         </div>
         
